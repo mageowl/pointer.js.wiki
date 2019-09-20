@@ -1,3 +1,3 @@
 Welcome to the pointer.js wiki!
 
-If have not already installed pointer.js, here is the [Install Guide](install_guide)
+If have not already installed pointer.js, here is the [Install Guide](Install-Guide)
