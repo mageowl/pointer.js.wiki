@@ -1,4 +1,3 @@
-# Install Guide
 >_Note: You need to import both js and css files._
 
 1. Import js file from 'https://seattleowl.com/pointer.js/pointer.js', like so:
